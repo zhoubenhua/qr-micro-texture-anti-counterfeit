@@ -59,6 +59,14 @@
 - **3546 条核验记录**，其中通过 1538 条、可疑 2008 条
 - 每条记录含验证时间、品类、用户编号、设备编号、验证地点、匹配分数、结论
 
+![微印盾核验记录](screenshots/verify-records.jpg)
+
+翻拍与复印样本的比对评估：
+
+![评估报告 1](screenshots/evaluation-1.png)
+
+![评估报告 2](screenshots/evaluation-2.png)
+
 ---
 
 ## 能做什么，不做什么
@@ -101,6 +109,7 @@
 README.md              方案与真实数据
 docs/how-it-works.md   技术路线：试过的三种特征方向
 docs/workflow.md       建档、核验、留痕的资料流程
+screenshots/           核验记录与评估报告截图
 ```
 
 **没有什么：** 算法实现、特征提取代码、模型参数、客户数据、源码。这些不出现在公开仓库里。
