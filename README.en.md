@@ -131,13 +131,15 @@ Not a demo dataset:
 - **3,546 verification records** — 1,538 passed, 2,008 flagged suspicious
 - Each record holds time, category, operator ID, device ID, location, match score and verdict
 
-![Verification records](screenshots/verify-records.jpg)
+Screens below are from the running system. UI labels were translated to English for this page; the production console itself runs in Chinese.
+
+![Verification console](screenshots/en-verify-records.jpg)
 
 Evaluation against photocopied and reprinted samples:
 
-![Evaluation report 1](screenshots/evaluation-1.png)
+![Evaluation report 1](screenshots/en-evaluation-1.jpg)
 
-![Evaluation report 2](screenshots/evaluation-2.png)
+![Evaluation report 2](screenshots/en-evaluation-2.jpg)
 
 ---
 
@@ -181,7 +183,8 @@ README.md              Chinese version
 docs/recognition.md    Recognition detail: texture scales, capture, four-step matching, error
 docs/how-it-works.md   Three feature routes, trade-offs, open problems
 docs/workflow.md       Enrolment, verification, audit trail
-screenshots/           Verification records and evaluation reports
+screenshots/           Console and evaluation reports (Chinese originals + English versions)
+assets/fiverr/         Fiverr gig cover images
 ```
 
 **Not here:** algorithm implementation, feature extraction code, model parameters, customer data, source code.
